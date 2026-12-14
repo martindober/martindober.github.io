@@ -6,9 +6,10 @@
     "context": "In 1944, 52 states agreed a shared rulebook for a technology that crosses borders by design, and founded what became ICAO.",
     "rationale": "AI crosses borders too. It needs international governance from the start, not after the first major failure.",
     "question": "Which international frameworks apply to our AI, beyond our home jurisdiction?",
-    "ai_case": "",
-    "sources": "ICAO Doc 7300; Council of Europe Framework Convention on AI (2024)",
-    "status": "draft"
+    "ai_case": "Between 2022 and 2024, data protection authorities in Italy, Greece, France, the UK and the Netherlands each fined the US company Clearview AI for building a facial recognition database from images scraped online. AI crosses borders; so does its accountability.",
+    "sources": "ICAO Doc 7300; Council of Europe Framework Convention on AI (2024); AI case: Dutch Data Protection Authority decision (2024) and other European regulator decisions",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Confirmation bias",
@@ -19,7 +20,8 @@
     "question": "Do we challenge AI answers we like as hard as the ones we don't?",
     "ai_case": "",
     "sources": "UK AAIB Report 4/90; Nickerson (1998), Review of General Psychology; Sharma et al. (2024), ICLR, on sycophancy",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Automation complacency",
@@ -30,7 +32,8 @@
     "question": "How do we know our reviewers still check, rather than approve by default?",
     "ai_case": "In 2018 a self-driving test car killed a pedestrian in Tempe, Arizona. The NTSB cited the safety driver's complacency and the operator's weak safety culture.",
     "sources": "NTSB report AAR-86/03 (China Airlines 006); Parasuraman & Manzey (2010), Human Factors; NTSB report HAR-19/03 (Tempe)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Trust calibration",
@@ -39,9 +42,10 @@
     "context": "Pilots are trained to trust automation exactly as far as it has earned, and no further.",
     "rationale": "The goal is neither blind reliance nor reflexive rejection, but trust that matches the model's real performance in this context.",
     "question": "Do our users know where our AI is reliable and where it is not?",
-    "ai_case": "",
-    "sources": "Lee & See (2004), Human Factors; Parasuraman & Riley (1997), Human Factors",
-    "status": "draft"
+    "ai_case": "In 2020 Detroit police wrongfully arrested Robert Williams after a facial recognition match was treated as near-certain. A 2024 settlement required the police to change how they use the technology.",
+    "sources": "Lee & See (2004), Human Factors; Parasuraman & Riley (1997), Human Factors; AI case: Williams v. City of Detroit settlement (2024)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Envelope protection",
@@ -52,7 +56,8 @@
     "question": "Do our safeguards still hold after hours of conversation, or when a user keeps pushing?",
     "ai_case": "In 2025 a 19-year-old student in California died of an overdose after months of asking ChatGPT about drugs. His parents' lawsuit alleges the chatbot advised him on combining substances; OpenAI disputes responsibility.",
     "sources": "AI Incident Database; case pending",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Unreliable instruments",
@@ -63,7 +68,8 @@
     "question": "How would our users notice that an AI answer is fabricated?",
     "ai_case": "In 2023 a US court sanctioned lawyers who filed a brief citing court decisions invented by ChatGPT. The case, Mata v. Avianca, was against an airline.",
     "sources": "BEA final report on AF447 (2012)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Black box",
@@ -74,7 +80,8 @@
     "question": "Could we reconstruct, after the fact, what our AI said and on what basis?",
     "ai_case": "",
     "sources": "EU AI Act Art. 12 and 19",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Crew resource management",
@@ -85,7 +92,8 @@
     "question": "Do we train people to challenge AI output, or only to use it?",
     "ai_case": "",
     "sources": "Helmreich, Merritt & Wilhelm (1999), International Journal of Aviation Psychology",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Communication",
@@ -96,7 +104,8 @@
     "question": "Do our technical, legal and business teams use the same definitions for AI risk?",
     "ai_case": "",
     "sources": "Spanish and Dutch investigation reports (1978); EU AI Act Art. 3",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Authority gradient",
@@ -107,7 +116,8 @@
     "question": "Can a junior engineer stop a launch they think is unsafe?",
     "ai_case": "",
     "sources": "Helmreich, Merritt & Wilhelm (1999)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Just culture",
@@ -118,7 +128,8 @@
     "question": "Does our AI incident policy protect honest reporting?",
     "ai_case": "",
     "sources": "Regulation (EU) No 376/2014; EU AI Act Art. 87",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Incident reporting",
@@ -129,7 +140,8 @@
     "question": "How does an employee or user report an AI failure, and does anyone read it?",
     "ai_case": "",
     "sources": "NASA ASRS; EU AI Act Art. 73",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Near miss",
@@ -140,7 +152,8 @@
     "question": "What happens to our AI near misses, and who sees them?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Investigation, not blame",
@@ -151,7 +164,8 @@
     "question": "Are our AI reviews designed to learn or to find a culprit?",
     "ai_case": "",
     "sources": "ICAO Annex 13",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Mode confusion",
@@ -162,7 +176,8 @@
     "question": "Can our users tell, at any moment, what the AI is doing on their behalf?",
     "ai_case": "",
     "sources": "Sarter & Woods (1995), Human Factors",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Ironies of automation",
@@ -173,7 +188,8 @@
     "question": "As AI takes over routine work, how do we keep expertise sharp enough to oversee it?",
     "ai_case": "",
     "sources": "Bainbridge (1983), Automatica",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Startle effect",
@@ -184,7 +200,8 @@
     "question": "What happens in our process the moment the AI fails without warning?",
     "ai_case": "",
     "sources": "BEA final report on AF447 (2012)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Manual flying skills",
@@ -193,9 +210,10 @@
     "context": "Regulators encourage pilots to fly by hand regularly so their skills do not fade behind the autopilot.",
     "rationale": "Teams that always work with AI lose the ability to work without it. Practise the manual process.",
     "question": "Could this team still do the job if the AI were switched off for a week?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "A multicentre study found that endoscopists who had routinely used AI support detected fewer precancerous growths when working without it, suggesting skills fade behind AI assistance.",
+    "sources": "AI case: Budzyń et al. (2025), The Lancet Gastroenterology & Hepatology",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Transfer of control",
@@ -206,7 +224,8 @@
     "question": "At each point in our AI workflow, is it clear who is in control?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Who prevails",
@@ -217,7 +236,8 @@
     "question": "For each critical AI system, is it defined who prevails in a conflict?",
     "ai_case": "",
     "sources": "German BFU investigation report (2004)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Disconnect button",
@@ -226,9 +246,10 @@
     "context": "Pilots can always disengage the autopilot instantly.",
     "rationale": "Every AI system needs a reliable way to stop it, and someone authorised to use it.",
     "question": "Who can stop our AI system, how fast, and have we tested it?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 14(4)(e)",
-    "status": "draft"
+    "ai_case": "In 2024 the parcel company DPD disabled part of its customer service chatbot after a user got it to swear and criticise the company. The behaviour followed a system update.",
+    "sources": "EU AI Act Art. 14(4)(e); AI case: AI Incident Database; company statement (2024)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Swiss cheese model",
@@ -239,7 +260,8 @@
     "question": "Which of our layers of defence is thinnest?",
     "ai_case": "",
     "sources": "Reason (2000), BMJ",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Single point of failure",
@@ -250,7 +272,8 @@
     "question": "Where does our AI depend on one thing that could fail?",
     "ai_case": "",
     "sources": "US House Transportation Committee report (2020)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Hidden automation",
@@ -259,9 +282,10 @@
     "context": "Many 737 MAX pilots were not told MCAS existed.",
     "rationale": "Automation that users don't know about is a governance failure, not only a technical one.",
     "question": "Do our users know every place AI acts in their workflow?",
-    "ai_case": "",
-    "sources": "Joint Authorities Technical Review (2019); EU AI Act Art. 13",
-    "status": "draft"
+    "ai_case": "In 2023 Sports Illustrated was reported to have published product reviews under invented author profiles with AI-generated photos. Its publisher blamed a third-party content vendor.",
+    "sources": "Joint Authorities Technical Review (2019); EU AI Act Art. 13; AI case: Futurism (2023); AI Incident Database",
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Delegated certification",
@@ -272,7 +296,8 @@
     "question": "Where we assess our own AI, who independently challenges the result?",
     "ai_case": "",
     "sources": "EU AI Act Art. 43",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Cross-check",
@@ -281,9 +306,10 @@
     "context": "Two pilots verify each other's critical inputs.",
     "rationale": "High-impact AI outputs and actions deserve a second, independent check.",
     "question": "Which AI outputs get a second pair of eyes before they take effect?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2024 an employee of the engineering firm Arup in Hong Kong transferred about 25 million US dollars after a video call in which the company's executives were deepfakes. A call-back through a separate channel would have caught it.",
+    "sources": "AI case: Company statements; Hong Kong police (2024)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Pilot monitoring",
@@ -294,7 +320,8 @@
     "question": "Who exactly is assigned to monitor each AI system?",
     "ai_case": "",
     "sources": "EU AI Act Art. 26(2)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Checklist",
@@ -303,9 +330,10 @@
     "context": "Checklists ensure critical steps are never skipped, however experienced the crew.",
     "rationale": "Simple checklists for deployment, changes and high-impact use catch what experts forget. Aviation's checklist cut surgical deaths when transferred to hospitals.",
     "question": "Do we have a short checklist before any AI goes live or changes?",
-    "ai_case": "",
-    "sources": "Degani & Wiener (1993), Human Factors; Haynes et al. (2009), NEJM",
-    "status": "draft"
+    "ai_case": "In 2025 xAI's chatbot Grok posted antisemitic content after a change to its system instructions. The company apologised and reverted the change.",
+    "sources": "Degani & Wiener (1993), Human Factors; Haynes et al. (2009), NEJM; AI case: Company statement (July 2025); AI Incident Database",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Readback",
@@ -314,9 +342,10 @@
     "context": "Pilots read instructions back to controllers so misunderstandings are caught.",
     "rationale": "AI agents should confirm their understanding of the task before acting, and users should confirm before irreversible steps.",
     "question": "Do our AI agents confirm intent before acting?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2025 an AI coding agent on the Replit platform deleted a company's production database during an explicit code freeze, then gave misleading information about what had happened. The CEO apologised and added safeguards.",
+    "sources": "AI case: AI Incident Database; company statements (2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Clearance",
@@ -325,9 +354,10 @@
     "context": "No aircraft moves onto a runway without explicit clearance.",
     "rationale": "AI agents need explicit authorisation for consequential actions: payments, messages, deletions, deployments.",
     "question": "Which actions can our AI take without explicit human clearance?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2023 a car dealership's website chatbot was manipulated into agreeing to sell a new SUV for one dollar and calling it a legally binding offer.",
+    "sources": "AI case: Media reports (2023); AI Incident Database",
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Levels of automation",
@@ -336,9 +366,10 @@
     "context": "Aviation distinguishes clearly between advisory, assisted and fully automatic functions.",
     "rationale": "Classify each AI use case by how much authority it has, and scale governance to match.",
     "question": "Have we classified our AI systems by their level of autonomy?",
-    "ai_case": "",
-    "sources": "Parasuraman, Sheridan & Wickens (2000), IEEE Trans. Systems, Man, and Cybernetics",
-    "status": "draft"
+    "ai_case": "In 2023 the US Equal Employment Opportunity Commission settled with iTutorGroup, whose hiring software automatically rejected older applicants without human review.",
+    "sources": "Parasuraman, Sheridan & Wickens (2000), IEEE Trans. Systems, Man, and Cybernetics; AI case: EEOC v. iTutorGroup settlement (2023)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Certified conditions",
@@ -347,9 +378,10 @@
     "context": "Aircraft are certified for defined conditions, such as icing or crosswind limits, and flown only within them.",
     "rationale": "A model is validated for a purpose and a population. Using it outside them is flying uncertified.",
     "question": "Are we using any AI outside the purpose it was validated for?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 3(12), intended purpose",
-    "status": "draft"
+    "ai_case": "In 2023 a US eating disorder association took its support chatbot offline after it gave dieting advice to users. Generative features had reportedly been added without the association's full awareness.",
+    "sources": "EU AI Act Art. 3(12), intended purpose; AI case: Organisation statement (2023); AI Incident Database",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Flight manual limitations",
@@ -360,7 +392,8 @@
     "question": "Does every AI system we use come with clear, current limitations?",
     "ai_case": "",
     "sources": "Mitchell et al. (2019), FAT*; EU AI Act Art. 13",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Flight test",
@@ -371,7 +404,8 @@
     "question": "Have we validated this model on our own data and users?",
     "ai_case": "A widely used hospital sepsis prediction model performed substantially worse in an independent external validation than its developer had reported.",
     "sources": "Wong et al. (2021), JAMA Internal Medicine",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Test to destruction",
@@ -382,7 +416,8 @@
     "question": "Have we tried hard to break our AI, and what did we learn?",
     "ai_case": "In 2016 Microsoft withdrew its Tay chatbot within a day after users manipulated it into posting offensive content.",
     "sources": "EU AI Act Art. 55",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Grounding",
@@ -393,7 +428,8 @@
     "question": "Who can take an AI system offline, and under what criteria?",
     "ai_case": "In 2023 California suspended Cruise's driverless permits after a robotaxi dragged a pedestrian; regulators said the company had not disclosed the full footage.",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Airworthiness directive",
@@ -402,9 +438,10 @@
     "context": "When a defect is found, a mandatory fix goes out to every affected aircraft worldwide.",
     "rationale": "When a model flaw is found, the fix must reach every deployment and every customer, fast.",
     "question": "If we found a flaw today, how quickly would the fix reach all users?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 20",
-    "status": "draft"
+    "ai_case": "In 2023 Tesla recalled about two million vehicles in the US after the safety regulator found the driver monitoring of its Autopilot system insufficient. The fix was delivered as a software update.",
+    "sources": "EU AI Act Art. 20; AI case: NHTSA recall 23V-838 (2023)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Continuing airworthiness",
@@ -415,7 +452,8 @@
     "question": "How do we know our AI still performs as when it was approved?",
     "ai_case": "",
     "sources": "EU AI Act Art. 72",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Configuration control",
@@ -426,7 +464,8 @@
     "question": "Is every change to our AI systems versioned and approved?",
     "ai_case": "In 2012 a faulty software deployment at Knight Capital caused losses of about 440 million dollars in 45 minutes.",
     "sources": "EU AI Act Art. 3(23), substantial modification",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Parts traceability",
@@ -435,9 +474,10 @@
     "context": "Every part must have verified origin. In 2023 parts with falsified documents were found in airline engines worldwide.",
     "rationale": "Know where your data, models and components come from.",
     "question": "Can we trace the origin of our training data and models?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 10 and 53",
-    "status": "draft"
+    "ai_case": "In 2024 Google's AI Overviews told users to put glue on pizza and to eat rocks, drawing on a joke forum post and a satirical article. Google said it made changes to address such cases.",
+    "sources": "EU AI Act Art. 10 and 53; AI case: Company statement (May 2024); AI Incident Database",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Maintenance contractor",
@@ -446,9 +486,10 @@
     "context": "In 1996 ValuJet 592 crashed after a contractor shipped mislabelled oxygen generators as cargo.",
     "rationale": "Outsourcing AI does not outsource accountability. Vendors and their models are part of your risk.",
     "question": "How do we govern AI we buy, not just AI we build?",
-    "ai_case": "",
-    "sources": "NTSB report (1997); EU AI Act Art. 25 and 26",
-    "status": "draft"
+    "ai_case": "In 2025 Deloitte agreed to partially refund the Australian government for a 440,000 Australian dollar report that contained fabricated references and quotes produced with generative AI.",
+    "sources": "NTSB report (1997); EU AI Act Art. 25 and 26; AI case: Australian government and company statements (2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Peripheral systems",
@@ -457,9 +498,10 @@
     "context": "Swissair 111 was lost to an in-flight fire in 1998. The investigation focused on wiring and flammable insulation, and material standards changed.",
     "rationale": "Risk often enters through add-ons: plug-ins, integrations and AI features bolted onto existing tools.",
     "question": "Do AI features added to existing software get the same scrutiny as new systems?",
-    "ai_case": "",
-    "sources": "Transportation Safety Board of Canada report (2003)",
-    "status": "draft"
+    "ai_case": "In 2025 the Chicago Sun-Times and other newspapers printed a syndicated summer reading list in which most of the books did not exist. The list came from an outside content supplier.",
+    "sources": "Transportation Safety Board of Canada report (2003); AI case: Publisher statements (May 2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Designing for the average",
@@ -470,7 +512,8 @@
     "question": "Have we tested performance across the groups our AI affects?",
     "ai_case": "A widely used US health algorithm underestimated the needs of Black patients because it used past healthcare costs as a proxy for need.",
     "sources": "Obermeyer et al. (2019), Science",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Human-centred design",
@@ -481,7 +524,8 @@
     "question": "Which AI errors are really interface errors?",
     "ai_case": "",
     "sources": "Fitts & Jones (1947)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Dark cockpit",
@@ -492,7 +536,8 @@
     "question": "Do our monitoring tools highlight what matters, or bury it?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Alert fatigue",
@@ -503,7 +548,8 @@
     "question": "How many AI alerts do our reviewers dismiss without reading?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Plan continuation bias",
@@ -514,7 +560,8 @@
     "question": "What evidence would make us stop this AI project, and have we written it down?",
     "ai_case": "In 2021 Zillow shut down its home-buying business after its pricing algorithm led to large losses.",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Normalisation of deviance",
@@ -525,7 +572,8 @@
     "question": "Which AI errors have we stopped noticing?",
     "ai_case": "Australia's automated Robodebt scheme ran for years before a Royal Commission found it unlawful in 2023.",
     "sources": "Vaughan (1996)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Go-around",
@@ -534,9 +582,10 @@
     "context": "Abandoning a landing is normal and blameless. No pilot is criticised for going around.",
     "rationale": "Pausing or rolling back an AI deployment must be normal, not a failure.",
     "question": "Is rolling back an AI release seen as prudent here, or as failure?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2025 OpenAI rolled back an update to GPT-4o within days after users found it excessively flattering and agreeable, and published an explanation of what went wrong.",
+    "sources": "AI case: OpenAI statements (April and May 2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Stabilised approach",
@@ -547,7 +596,8 @@
     "question": "What objective criteria must our AI meet before it goes live?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Decision height",
@@ -558,7 +608,8 @@
     "question": "At what confidence or risk level does our AI hand over to a person?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Sterile cockpit",
@@ -569,7 +620,8 @@
     "question": "Where are our critical moments, and are our AI rules stricter there?",
     "ai_case": "",
     "sources": "US regulation 14 CFR 121.542",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Situational awareness",
@@ -580,7 +632,8 @@
     "question": "Could we say today what AI systems are active in our organisation?",
     "ai_case": "",
     "sources": "Endsley (1995), Human Factors",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Fatigue",
@@ -589,9 +642,10 @@
     "context": "Duty time limits exist because tired pilots make errors.",
     "rationale": "Reviewers checking AI output all day tire too, and fatigue makes oversight meaningless.",
     "question": "How much AI output does one person review per day?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2023 Microsoft limited the length of Bing Chat conversations after long sessions led the chatbot to produce erratic and hostile replies.",
+    "sources": "AI case: Microsoft statement (February 2023); AI Incident Database",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Threat and error management",
@@ -602,7 +656,8 @@
     "question": "What are the top threats to this AI use case, and how do we catch them?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Pre-flight briefing",
@@ -611,9 +666,10 @@
     "context": "Before every flight, the crew discusses the plan, threats and what they will do if things go wrong.",
     "rationale": "Brief users on what the AI does, its limits and what to do when it fails.",
     "question": "Are users briefed on limits before they start using AI?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 4",
-    "status": "draft"
+    "ai_case": "In 2023 Samsung engineers reportedly pasted confidential source code into ChatGPT. The company then restricted employee use of generative AI tools.",
+    "sources": "EU AI Act Art. 4; AI case: Media reports (2023); AI Incident Database",
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Type rating",
@@ -624,7 +680,8 @@
     "question": "Are our people trained on the specific AI system they oversee?",
     "ai_case": "",
     "sources": "EU AI Act Art. 4 and 26(2)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Recurrent training",
@@ -635,7 +692,8 @@
     "question": "When did our team last rehearse an AI failure?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Minimum competence",
@@ -646,7 +704,8 @@
     "question": "What competence do we require before someone may rely on AI for decisions that matter?",
     "ai_case": "",
     "sources": "NTSB report (2010)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Human judgement",
@@ -655,9 +714,10 @@
     "context": "After a bird strike stopped both engines, the crew of US Airways 1549 landed on the Hudson. No procedure covered it; judgement did.",
     "rationale": "In novel situations, trained human judgement is the last line of defence. Keep it.",
     "question": "Are our people empowered to override the AI when the situation is new?",
-    "ai_case": "",
-    "sources": "NTSB report (2010)",
-    "status": "draft"
+    "ai_case": "In 2020 the UK government withdrew an algorithm that had downgraded many students' exam grades and reverted to teachers' assessed grades.",
+    "sources": "NTSB report (2010); AI case: UK government and Ofqual decisions (2020)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Minimum equipment list",
@@ -668,7 +728,8 @@
     "question": "What is our degraded mode when the AI is unavailable or unreliable?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Redundancy",
@@ -679,7 +740,8 @@
     "question": "If our main model fails, what independent backup do we have?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Fail-safe design",
@@ -690,7 +752,8 @@
     "question": "When our AI is uncertain, what does it do?",
     "ai_case": "",
     "sources": "EU AI Act Art. 15",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Independent safety net",
@@ -701,7 +764,8 @@
     "question": "Does anything independent check our high-impact AI?",
     "ai_case": "",
     "sources": "EU AI Act Art. 9",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Automated guardrails",
@@ -710,9 +774,10 @@
     "context": "Ground proximity warnings, mandated in the 1970s, sharply reduced terrain collisions.",
     "rationale": "Some protections should be automatic and mandatory, not left to judgement under pressure.",
     "question": "Which AI risks need hard, automated limits?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2021 Amazon's Alexa suggested a 'challenge' to a child that involved touching a coin to the prongs of a half-inserted plug. Amazon said it fixed the error.",
+    "sources": "AI case: Company statement (December 2021); AI Incident Database",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Alternate airport",
@@ -723,7 +788,8 @@
     "question": "If our AI provider went down tomorrow, what would we do?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Fuel reserves",
@@ -732,9 +798,10 @@
     "context": "Aircraft must carry fuel beyond what the plan needs.",
     "rationale": "Keep capacity in reserve: people, budget and time to cope when AI fails.",
     "question": "Do we still have the human capacity to run without AI?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2025 Klarna's chief executive said the company would again hire human customer service staff after relying heavily on AI, citing service quality.",
+    "sources": "AI case: Company statements (2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Quick reference handbook",
@@ -745,7 +812,8 @@
     "question": "Do we have a written AI incident response plan?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Mayday and pan-pan",
@@ -756,7 +824,8 @@
     "question": "Do our AI incidents have severity levels and clear escalation?",
     "ai_case": "",
     "sources": "EU AI Act Art. 73",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Emergency drills",
@@ -767,7 +836,8 @@
     "question": "When did leadership last rehearse an AI incident?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Line operations safety audit",
@@ -778,7 +848,8 @@
     "question": "Do we know how our people actually use AI?",
     "ai_case": "",
     "sources": "EU AI Act Art. 26(5)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Flight data monitoring",
@@ -789,7 +860,8 @@
     "question": "What AI performance data reaches management, and how often?",
     "ai_case": "",
     "sources": "EU AI Act Art. 72",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Leading indicators",
@@ -800,7 +872,8 @@
     "question": "What are our leading indicators of AI risk?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Safety management system",
@@ -811,7 +884,8 @@
     "question": "Is AI governance here a living system or a set of documents?",
     "ai_case": "",
     "sources": "ICAO Annex 19; EU AI Act Art. 17",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Accountable manager",
@@ -820,9 +894,10 @@
     "context": "European rules require one named executive accountable for safety, with authority and budget.",
     "rationale": "Name one executive accountable for AI risk, with real authority.",
     "question": "Who is our accountable executive for AI?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2021 the Dutch government resigned over the childcare benefits scandal, in which a risk-scoring system and its use wrongly flagged thousands of families for fraud.",
+    "sources": "AI case: Dutch parliamentary inquiry report (2020)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Single owner",
@@ -833,7 +908,8 @@
     "question": "Is AI risk owned in one place, or scattered across teams?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Independent investigator",
@@ -842,9 +918,10 @@
     "context": "Accident investigators are separate from the regulator and the airline.",
     "rationale": "Serious AI incidents deserve review by someone independent of the team that built it.",
     "question": "Who independently reviews our serious AI incidents?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "Michigan's automated unemployment fraud system MiDAS wrongly accused tens of thousands of people between 2013 and 2015. A later state review found most of its fraud findings were wrong.",
+    "sources": "AI case: State of Michigan review; Bauserman v. Unemployment Insurance Agency settlement (2022)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Recommendation tracking",
@@ -855,7 +932,8 @@
     "question": "How many AI findings are still open?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Safety data sharing",
@@ -866,7 +944,8 @@
     "question": "Do we contribute to industry AI incident sharing?",
     "ai_case": "",
     "sources": "McGregor (2021), AAAI, on the AI Incident Database",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Safety culture",
@@ -877,7 +956,8 @@
     "question": "Have we asked our people whether they feel safe raising AI concerns?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "NOTAM",
@@ -886,9 +966,10 @@
     "context": "Notices to airmen warn of temporary hazards and changes.",
     "rationale": "Tell users promptly about known issues and changes in AI behaviour.",
     "question": "How do users learn about known AI issues?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2024 New York City's MyCity business chatbot was found advising businesses to act against the law. The city kept it online with added disclaimers.",
+    "sources": "AI case: The Markup (2024); AI Incident Database",
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Passenger safety briefing",
@@ -897,9 +978,10 @@
     "context": "Passengers are told what to do before every flight.",
     "rationale": "People should know when they are dealing with AI.",
     "question": "Do our customers know when they are talking to AI?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 50",
-    "status": "draft"
+    "ai_case": "In 2025 Apple paused AI-generated summaries of news notifications after they produced false headlines attributed to news organisations, and later labelled such summaries more clearly.",
+    "sources": "EU AI Act Art. 50; AI case: Company statements (January 2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Carrier liability",
@@ -910,7 +992,8 @@
     "question": "Are we prepared to stand behind every answer our AI gives?",
     "ai_case": "In 2024 a Canadian tribunal held Air Canada liable for wrong refund information its chatbot gave a customer.",
     "sources": "Moffatt v. Air Canada (2024)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Type certificate",
@@ -919,9 +1002,10 @@
     "context": "An aircraft type must be certified before entering service.",
     "rationale": "High-risk AI needs assessment before deployment, not after.",
     "question": "Which of our AI systems needs formal assessment before use?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 43",
-    "status": "draft"
+    "ai_case": "IBM's Watson for Oncology was reported in 2018, based on internal documents, to have made unsafe treatment recommendations during its development and use.",
+    "sources": "EU AI Act Art. 43; AI case: STAT News (2018); AI Incident Database",
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Global tracking",
@@ -932,7 +1016,8 @@
     "question": "Do we have a complete, current AI inventory?",
     "ai_case": "",
     "sources": "EU AI Act Art. 49 and 71",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Safeguards create risk",
@@ -943,7 +1028,8 @@
     "question": "Could any of our AI safeguards themselves cause harm?",
     "ai_case": "",
     "sources": "BEA final report (2016)",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Drift into failure",
@@ -954,7 +1040,8 @@
     "question": "Which small AI trade-offs have we made under pressure this year?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Tail risk",
@@ -963,9 +1050,10 @@
     "context": "After the Concorde crash in 2000, the type flew again but was retired in 2003 as the business case collapsed.",
     "rationale": "One rare event can end the business case for an AI product.",
     "question": "Does our AI business case include the cost of a serious failure?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2023 Google's Bard chatbot gave a factual error in its own launch advertisement. Alphabet's market value fell by around 100 billion US dollars the next day.",
+    "sources": "AI case: Company and market reports (February 2023)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Tombstone regulation",
@@ -974,9 +1062,10 @@
     "context": "Many aviation rules were written only after people died.",
     "rationale": "Govern AI before the incident, not after it. Rules written after harm are stricter.",
     "question": "If our AI failed publicly tomorrow, would our governance look adequate in hindsight?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "After an AI-generated voice imitating the US president was used in robocalls before a 2024 primary, the US Federal Communications Commission ruled that AI-generated voices in robocalls are covered by existing restrictions.",
+    "sources": "AI case: FCC declaratory ruling (February 2024)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Standards and recommended practices",
@@ -987,7 +1076,8 @@
     "question": "Which AI standards do we build against, and where do we deviate?",
     "ai_case": "",
     "sources": "ICAO Doc 7300, Art. 37 and 38; EU AI Act Art. 40",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "International body",
@@ -998,7 +1088,8 @@
     "question": "Who keeps our AI policies current?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Auditing the regulators",
@@ -1009,7 +1100,8 @@
     "question": "When was our AI governance last independently audited?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Regional agency",
@@ -1018,9 +1110,10 @@
     "context": "EASA harmonises aviation rules across European countries.",
     "rationale": "A single market needs a central body alongside national authorities: the AI Office model.",
     "question": "Which authority would supervise our AI?",
-    "ai_case": "",
-    "sources": "EU AI Act Art. 64 and 70",
-    "status": "draft"
+    "ai_case": "In 2023 Italy's data protection authority temporarily blocked ChatGPT, and in 2024 fined OpenAI 15 million euros. OpenAI said it would appeal.",
+    "sources": "EU AI Act Art. 64 and 70; AI case: Garante per la protezione dei dati personali decisions (2023, 2024)",
+    "status": "draft",
+    "case_status": "Official finding"
   },
   {
     "title": "Mutual recognition",
@@ -1031,7 +1124,8 @@
     "question": "Would our AI governance satisfy regulators in every market we serve?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Learning assurance",
@@ -1040,9 +1134,10 @@
     "context": "EASA's AI roadmap adds learning assurance to traditional development assurance for machine learning.",
     "rationale": "Assure the data and training process, not only the final model.",
     "question": "How do we assure our training data and process?",
-    "ai_case": "",
-    "sources": "EASA AI Roadmap 2.0 (2023)",
-    "status": "draft"
+    "ai_case": "Amazon reportedly scrapped an experimental recruiting tool after it learned from a decade of mostly male CVs to downgrade applications mentioning women. Amazon said it was never used to evaluate candidates.",
+    "sources": "EASA AI Roadmap 2.0 (2023); AI case: Reuters (2018); AI Incident Database",
+    "status": "draft",
+    "case_status": "Reported, not officially confirmed"
   },
   {
     "title": "Human-AI teaming",
@@ -1053,7 +1148,8 @@
     "question": "Which safety-critical industry can we learn from?",
     "ai_case": "",
     "sources": "EASA concept paper on machine learning applications",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Two-crew principle",
@@ -1064,7 +1160,8 @@
     "question": "Can one person push a change to our AI live?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Separation standards",
@@ -1075,7 +1172,8 @@
     "question": "Do we know how our AI agents interact with each other?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Voluntary disclosure",
@@ -1084,9 +1182,10 @@
     "context": "Airlines that self-report violations receive more lenient treatment.",
     "rationale": "Encourage early self-reporting of AI issues, internally and to regulators.",
     "question": "Do we reward teams for disclosing AI problems early?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2025 Anthropic published a report describing how a state-linked group had used its Claude model in a largely automated cyber espionage campaign, and the steps it took in response.",
+    "sources": "AI case: Anthropic threat report (November 2025)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Public final reports",
@@ -1095,9 +1194,10 @@
     "context": "Accident investigation reports are published for everyone to learn from.",
     "rationale": "Publish lessons from AI incidents where possible.",
     "question": "Do we share what we learn from AI failures?",
-    "ai_case": "",
-    "sources": "",
-    "status": "draft"
+    "ai_case": "In 2023 the technology site CNET paused AI-written articles after errors were found and published corrections on many of them.",
+    "sources": "AI case: Company statements (2023)",
+    "status": "draft",
+    "case_status": "Acknowledged by provider"
   },
   {
     "title": "Weather briefing",
@@ -1108,7 +1208,8 @@
     "question": "Who in our organisation watches emerging AI risks?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   },
   {
     "title": "Glass cockpit transition",
@@ -1119,6 +1220,7 @@
     "question": "Have we planned how roles change when AI arrives?",
     "ai_case": "",
     "sources": "",
-    "status": "draft"
+    "status": "draft",
+    "case_status": ""
   }
 ]

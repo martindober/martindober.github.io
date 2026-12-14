@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (3)
+- Added AI cases to 32 more lessons (43 of 102 now have one), drawn from public expert sources and incident repositories.
+- Each AI case now carries a status label: official finding, acknowledged by provider, or reported but not officially confirmed.
+
 ## 2026-12-14 (2)
 - Added a discussion section with comments and reactions (giscus) and a "Suggest a new lesson" button.
 

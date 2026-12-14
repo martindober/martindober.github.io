@@ -103,6 +103,8 @@ details[open] summary .lb::after{content:" (close)";color:var(--mute);font-weigh
 .ask{background:var(--panel);border-left:4px solid var(--c);padding:10px 12px;font-weight:500}
 .case{border:1.5px solid var(--line);border-radius:6px;padding:10px 12px}
 .case h3{color:var(--a)}
+.st{display:inline-block;margin-left:6px;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;border:1.5px solid currentColor;vertical-align:1px}
+.st-o{color:var(--d)}.st-r{color:var(--l)}
 .ref{font-size:14px;color:var(--mute)}
 .empty{padding:40px 0;color:var(--mute);grid-column:1/-1}
 </style>
@@ -143,7 +145,7 @@ details[open] summary .lb::after{content:" (close)";color:var(--mute);font-weigh
     </script>
    </div>
   </section>
-  <p class="tag" style="margin-top:20px;border-left:3px solid var(--line);padding-left:10px">Living document, updated regularly. Sources are being verified against original reports and papers; corrections are welcome. AI cases still before the courts are described as allegations. EU AI Act references reflect the Act as amended by the Digital Omnibus on AI (2026). For education and discussion, not legal advice. Licence: CC BY 4.0.</p>
+  <p class="tag" style="margin-top:20px;border-left:3px solid var(--line);padding-left:10px">Living document, updated regularly. Sources are being verified against original reports and papers; corrections are welcome. AI cases are drawn from public expert sources, including the International AI Safety Report 2026, the AI Incident Database, the OECD AI Incidents and Hazards Monitor, the MIT AI Incident Tracker and the AIAAIC Repository, and are labelled by status: official finding (court, regulator, investigation or peer-reviewed study), acknowledged by the provider, or reported but not officially confirmed. Reported cases may lack a statement from the provider. AI cases still before the courts are described as allegations. EU AI Act references reflect the Act as amended by the Digital Omnibus on AI (2026). For education and discussion, not legal advice. Licence: CC BY 4.0.</p>
  </div>
 </main>
 
@@ -158,7 +160,7 @@ const key=t=>TH[t]||"s";
 const match=x=>{const q=$("q").value.trim().toLowerCase(),th=$("th").value;return(!th||x.theme===th)&&(!$("cs").checked||x.ai_case)&&(!q||[x.title,x.description,x.context,x.rationale,x.question,x.ai_case,x.sources].join(" ").toLowerCase().includes(q))};
 function render(){
  const v=items.filter(match);
- $("list").innerHTML=v.length?v.map(x=>`<li class="it" id="n${x.n}" style="--c:var(--${key(x.theme)})"><div class="hd"><span class="num">${x.n}</span><p class="term">${esc(x.title)}</p></div><p class="desc">${esc(x.description)}</p><span class="tag"><span class="k">${esc(x.theme)}</span>${x.ai_case?" · includes an AI case":""}</span><details><summary>${chev}<span class="lb">Context, rationale and question</span></summary><div class="bd"><div><h3>Context: in aviation</h3><p>${esc(x.context)}</p></div><div><h3>Rationale: why it matters for AI</h3><p>${esc(x.rationale)}</p></div>${x.ai_case?`<div class="case"><h3>AI case</h3><p>${esc(x.ai_case)}</p></div>`:""}<p class="ask">Question: ${esc(x.question)}</p>${x.sources?`<p class="ref">Sources: ${esc(x.sources)}</p>`:""}</div></details></li>`).join(""):'<li class="empty">No lessons match. Clear the search or choose all themes.</li>';
+ $("list").innerHTML=v.length?v.map(x=>`<li class="it" id="n${x.n}" style="--c:var(--${key(x.theme)})"><div class="hd"><span class="num">${x.n}</span><p class="term">${esc(x.title)}</p></div><p class="desc">${esc(x.description)}</p><span class="tag"><span class="k">${esc(x.theme)}</span>${x.ai_case?" · includes an AI case":""}</span><details><summary>${chev}<span class="lb">Context, rationale and question</span></summary><div class="bd"><div><h3>Context: in aviation</h3><p>${esc(x.context)}</p></div><div><h3>Rationale: why it matters for AI</h3><p>${esc(x.rationale)}</p></div>${x.ai_case?`<div class="case"><h3>AI case <span class="st st-${x.case_status&&x.case_status.startsWith("Reported")?"r":"o"}">${esc(x.case_status||"Reported, not officially confirmed")}</span></h3><p>${esc(x.ai_case)}</p>${(x.case_status||"").startsWith("Reported")?`<p class="ref">This case is based on media reports and public incident databases. It has not been officially confirmed, and the provider may not have commented.</p>`:""}</div>`:""}<p class="ask">Question: ${esc(x.question)}</p>${x.sources?`<p class="ref">Sources: ${esc(x.sources)}</p>`:""}</div></details></li>`).join(""):'<li class="empty">No lessons match. Clear the search or choose all themes.</li>';
  $("cnt").textContent=`Showing ${v.length} of ${items.length}`;
 }
 function start(data){
