@@ -25,11 +25,11 @@
     "title": "Automation complacency",
     "theme": "Human and machine",
     "description": "Keeps human review real when the AI is usually right.",
-    "context": "When automation is reliable, pilots monitor it less and miss the rare moment it fails.",
+    "context": "In 1985 China Airlines 006, a Boeing 747, lost power in one engine at cruise. The autopilot quietly compensated until it could not. The crew, trusting it, noticed too late, and the aircraft rolled and dived more than 30,000 feet before they recovered it.",
     "rationale": "A reliable model turns human review into a rubber stamp. The human in the loop is only a control if they still look.",
     "question": "How do we know our reviewers still check, rather than approve by default?",
     "ai_case": "In 2018 a self-driving test car killed a pedestrian in Tempe, Arizona. The NTSB cited the safety driver's complacency and the operator's weak safety culture.",
-    "sources": "Parasuraman & Manzey (2010), Human Factors; NTSB report HAR-19/03",
+    "sources": "NTSB report AAR-86/03 (China Airlines 006); Parasuraman & Manzey (2010), Human Factors; NTSB report HAR-19/03 (Tempe)",
     "status": "draft"
   },
   {
