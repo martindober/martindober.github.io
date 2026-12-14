@@ -109,6 +109,40 @@ details[open] summary .lb::after{content:" (close)";color:var(--mute);font-weigh
 <main class="band">
  <div class="wrap">
   <ul class="list" id="list"></ul>
+  <style>
+  .talk{margin-top:48px;padding-top:28px;border-top:3px solid var(--ink)}
+  .talk h2{font:700 clamp(26px,3.5vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px}
+  .talk p{margin:0 0 16px;max-width:64ch;color:var(--mute)}
+  .acts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+  .btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .btn:hover{border-color:var(--p)}
+  </style>
+  <section class="talk" id="discuss">
+   <h2>Questions, comments and suggestions</h2>
+   <p>Which lesson resonates with your work in AI? Which one is missing? React to the list, ask a question or start a discussion below. Commenting needs a free GitHub account.</p>
+   <div class="acts">
+    <a class="btn pri" href="#giscus-box">Comment or ask a question</a>
+    <a class="btn" href="https://github.com/martindober/martindober.github.io/issues/new?title=Lesson%20suggestion%3A%20&body=**Aviation%20concept%3A**%0A%0A**What%20happened%20or%20what%20aviation%20introduced%3A**%0A%0A**Lesson%20for%20AI%20governance%3A**%0A%0A**Source%20(investigation%20report%2C%20regulation%20or%20peer-reviewed%20paper)%3A**%0A%0A**Related%20AI%20case%20(optional)%3A**%0A" target="_blank" rel="noopener">Suggest a new lesson</a>
+   </div>
+   <div id="giscus-box">
+    <script src="https://giscus.app/client.js"
+        data-repo="martindober/martindober.github.io"
+        data-repo-id="R_kgDOSRIXpg"
+        data-category="Q&amp;A"
+        data-category-id="DIC_kwDOSRIXps4DNb9R"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+    </script>
+   </div>
+  </section>
   <p class="tag" style="margin-top:20px;border-left:3px solid var(--line);padding-left:10px">Living document, updated regularly. Sources are being verified against original reports and papers; corrections are welcome. AI cases still before the courts are described as allegations. EU AI Act references reflect the Act as amended by the Digital Omnibus on AI (2026). For education and discussion, not legal advice. Licence: CC BY 4.0.</p>
  </div>
 </main>

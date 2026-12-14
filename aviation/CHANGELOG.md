@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-14 (2)
+- Added a discussion section with comments and reactions (giscus) and a "Suggest a new lesson" button.
+
 ## 2026-12-14
 - Lesson 3, Automation complacency: aviation context now based on China Airlines 006 (1985).
 - Footer note updated to describe the list as a living document.
