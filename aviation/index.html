@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI governance lessons from aviation</title>
+<meta name="claude:search" content="A numbered list of more than 100 aviation safety concepts, such as black box, crew resource management and confirmation bias, each explained for AI practitioners with the lesson for AI, a question to ask, and related AI incidents. Readers browse cards in a multi-column grid, each with a short description, filter by theme, search, and open any card for context, rationale and a question. It looks like an avionics display, with colour-coded themes on a white or dark ground.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference for AI practitioners, calm and exact
+   IDEA an avionics display: each aviation concept is an instrument AI can borrow
+   PICTURE an index panel of every numbered term, colour-coded by theme, each a button
+   COLOUR white or cockpit black ground, ink, seven avionics colours for themes
+   TYPE Barlow Condensed for numbers and terms, Barlow for text
+   LAYOUT title and figures, full-width index panel, then filters and the numbered list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0f14);--ink:light-dark(#14171c,#e9edf2);--mute:light-dark(#59626e,#9aa4b0);--line:light-dark(#dfe3e8,#262c35);--panel:light-dark(#f3f5f7,#141920);
+--h:light-dark(#c4148c,#ff5cc8);--p:light-dark(#007f9e,#3fd0ef);--l:light-dark(#b06400,#ffb547);--d:light-dark(#1f8a3b,#4fd17a);--t:light-dark(#5b4bd6,#a99bff);--a:light-dark(#c8321e,#ff7a66);--s:light-dark(#4a5563,#aab4c0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,.fn,.term,.num,.cell b{font-family:"Barlow Condensed",Barlow,sans-serif}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px;text-wrap:balance;font-weight:700;letter-spacing:-.01em}
+.lede{margin:0 0 10px;max-width:64ch;color:var(--mute);font-size:17px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fb{border-top:3px solid var(--ink);padding-top:6px}
+.fn{font-size:clamp(30px,4vw,44px);font-weight:700;line-height:1}
+.fl{font-size:14px;color:var(--mute)}
+.idx{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px;background:var(--panel);padding:10px;border-radius:10px}
+.cell{display:flex;gap:8px;align-items:baseline;text-align:left;border:0;background:var(--bg);border-left:4px solid var(--c);padding:6px 8px;min-height:44px;cursor:pointer;border-radius:3px;font-size:14px;line-height:1.2}
+.cell b{color:var(--c);font-size:15px;flex:none;min-width:2.1em}
+.cell:hover{background:color-mix(in srgb,var(--c) 12%,var(--bg))}
+.cell.off{opacity:.25}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px;color:var(--mute)}
+.keys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+@media(max-width:760px){.top{grid-template-columns:1fr}}
+@media(max-width:420px){.idx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>AI governance: lessons from aviation</h1>
+    <p class="lede">My career started in aviation, and my brother flies the Airbus A350 today. Aviation has stayed close to me ever since, and I remain fascinated by how safe flying has become. The more I work with AI, the more parallels I see.</p>
+    <p class="lede">Aviation did not become safe by chance. Over decades, and often through tragedy, it learned how to govern a complex, automated, life-critical system: shared international rules, independent investigation, open reporting, and a culture that treats every incident as a lesson. AI now carries similar stakes. It does not have decades to learn the same lessons the hard way.</p>
+    <p class="lede">Each entry takes one aviation concept and shows what it means for building, deploying and overseeing AI. The list opens with the Chicago Convention, where aviation governance began, then follows in order of relevance to AI. Read the short descriptions, skip what you know, and open any card for the context, the rationale and a question to ask.</p>
+   </div>
+   <div class="figs" id="figs"></div>
+  </div>
+  <div class="keys" id="keys"></div>
+ </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px max(5vw,16px)}
+.ctl{min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+#q{flex:1 1 220px}
+.cnt{font-size:14px;color:var(--mute);margin-left:auto}
+.lnk{background:none;border:0;color:var(--p);cursor:pointer;min-height:44px;font-size:15px;padding:0 4px;text-decoration:underline}
+.tog{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;cursor:pointer}
+.tog input{width:20px;height:20px}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<nav class="bar" aria-label="Filters">
+ <div class="wrap">
+  <select class="ctl" id="th" aria-label="Theme"></select>
+  <input class="ctl" id="q" type="search" placeholder="Search, e.g. bias, logging, agents" aria-label="Search lessons">
+  <label class="tog"><input type="checkbox" id="cs">With AI cases only</label>
+  <button class="lnk" id="ex">Open all</button><button class="lnk" id="co">Close all</button>
+  <span class="cnt" id="cnt"></span>
+ </div>
+</nav>
+
+<style>
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;align-items:start}
+.it{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:6px;padding:14px 16px 6px;scroll-margin-top:90px}
+.hd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 12px;align-items:baseline}
+.num{font-size:30px;font-weight:700;line-height:1;color:var(--c)}
+.term{font-size:22px;font-weight:700;line-height:1.15;margin:0}
+.desc{margin:8px 0 6px;font-size:16px}
+.tag{font-size:13px;color:var(--mute)}
+.tag .k{color:var(--c);font-weight:600}
+.it summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:44px;color:var(--p);font-size:15px;font-weight:500}
+.it summary::-webkit-details-marker{display:none}
+.ch{width:20px;height:20px;transition:transform .2s}
+details[open] .ch{transform:rotate(90deg)}
+details[open] summary .lb::after{content:" (close)";color:var(--mute);font-weight:400}
+.bd{display:grid;gap:12px;padding:0 0 12px}
+.bd h3{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 2px}
+.bd p{margin:0}
+.ask{background:var(--panel);border-left:4px solid var(--c);padding:10px 12px;font-weight:500}
+.case{border:1.5px solid var(--line);border-radius:6px;padding:10px 12px}
+.case h3{color:var(--a)}
+.ref{font-size:14px;color:var(--mute)}
+.empty{padding:40px 0;color:var(--mute);grid-column:1/-1}
+</style>
+<main class="band">
+ <div class="wrap">
+  <ul class="list" id="list"></ul>
+  <p class="tag" style="margin-top:20px;border-left:3px solid var(--line);padding-left:10px">Draft. Facts, cases and references are checked against primary sources before publication. AI cases still before the courts are described as allegations. EU AI Act references reflect the Act as amended by the Digital Omnibus on AI (2026). For education and discussion, not legal advice. Licence: CC BY 4.0.</p>
+ </div>
+</main>
+
+<script>
+{
+const TH={"Human and machine":"h","People and culture":"p","Learning from incidents":"l","Design and safeguards":"d","Testing and monitoring":"t","Accountability":"a","Standards and regulation":"s"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const chev='<svg class="ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+let items=[];
+const key=t=>TH[t]||"s";
+const match=x=>{const q=$("q").value.trim().toLowerCase(),th=$("th").value;return(!th||x.theme===th)&&(!$("cs").checked||x.ai_case)&&(!q||[x.title,x.description,x.context,x.rationale,x.question,x.ai_case,x.sources].join(" ").toLowerCase().includes(q))};
+function render(){
+ const v=items.filter(match);
+ $("list").innerHTML=v.length?v.map(x=>`<li class="it" id="n${x.n}" style="--c:var(--${key(x.theme)})"><div class="hd"><span class="num">${x.n}</span><p class="term">${esc(x.title)}</p></div><p class="desc">${esc(x.description)}</p><span class="tag"><span class="k">${esc(x.theme)}</span>${x.ai_case?" · includes an AI case":""}</span><details><summary>${chev}<span class="lb">Context, rationale and question</span></summary><div class="bd"><div><h3>Context: in aviation</h3><p>${esc(x.context)}</p></div><div><h3>Rationale: why it matters for AI</h3><p>${esc(x.rationale)}</p></div>${x.ai_case?`<div class="case"><h3>AI case</h3><p>${esc(x.ai_case)}</p></div>`:""}<p class="ask">Question: ${esc(x.question)}</p>${x.sources?`<p class="ref">Sources: ${esc(x.sources)}</p>`:""}</div></details></li>`).join(""):'<li class="empty">No lessons match. Clear the search or choose all themes.</li>';
+ $("cnt").textContent=`Showing ${v.length} of ${items.length}`;
+}
+function start(data){
+ items=data.map((x,i)=>({...x,n:i+1}));
+ const themes=Object.keys(TH);
+ $("figs").innerHTML=[[items.length,"aviation lessons"],[items.filter(x=>x.ai_case).length,"with AI cases"],[themes.length,"themes"]].map(f=>`<div class="fb"><div class="fn">${f[0]}</div><div class="fl">${f[1]}</div></div>`).join("");
+ $("keys").innerHTML=themes.map(t=>`<span><i style="background:var(--${TH[t]})"></i>${esc(t)}</span>`).join("");
+ $("th").innerHTML='<option value="">All themes</option>'+themes.map(t=>`<option>${esc(t)}</option>`).join("");
+ ["q","th","cs"].forEach(id=>$(id).addEventListener("input",render));
+ $("ex").addEventListener("click",()=>document.querySelectorAll("#list details").forEach(d=>d.open=true));
+ $("co").addEventListener("click",()=>document.querySelectorAll("#list details").forEach(d=>d.open=false));
+ render();
+ if(location.hash){const el=document.querySelector(location.hash);if(el){el.querySelector("details").open=true;el.scrollIntoView()}}
+}
+$("list").innerHTML='<li class="empty">Loading lessons...</li>';
+fetch("lessons.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(start).catch(()=>{$("list").innerHTML='<li class="empty">The lessons could not be loaded. Please refresh the page.</li>'});
+}
+</script>
+</body>
+</html>
